@@ -1,4 +1,5 @@
 Full-Stack Integration Analysis
+___________________________________________________________________________________________________
 1. CORS Explained
 CORS stands for Cross-Origin Resource Sharing. It is a safety rule in the browser. A website can only get data from another website if that other website says "yes, you are allowed."
 
@@ -27,5 +28,3 @@ A big advantage of axios over fetch is that it saves work in a large app. With a
 
 Axios also turns the response into JSON for you. It also treats error statuses like 404 and 500 as real errors, so they go to catch. With fetch, you must check response.ok and call .json() yourself every time, and fetch only throws an error when the network fails. For a big project, axios means less repeated code and fewer mistakes. The only cost is one extra package to install.
 
-Est. Credits Used: 0.21
-Elapsed time: 5s
